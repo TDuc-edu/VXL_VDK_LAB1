@@ -95,7 +95,7 @@ int main(void)
   while (1)
   {
 	  for(int counter = 1; counter <=12; counter ++){
-		  display_led(counter);
+		  setNumberOnClock(counter);
 		  HAL_Delay(1000);
 	  }
 
