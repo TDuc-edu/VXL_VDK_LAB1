@@ -9,5 +9,7 @@
 #define INC_AUTO_LED_H_
 
 void display_led(int num);
+void clearAllClock (); //tat tat ca 12 led
+
 
 #endif /* INC_AUTO_LED_H_ */

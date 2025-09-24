@@ -193,3 +193,19 @@ void display_led(int num){
 
 	}
 }
+
+
+void clearAllClock(){
+	HAL_GPIO_WritePin(GPIOA, LED1_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED2_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED3_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED4_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED5_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED6_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED7_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED8_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED9_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED10_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED11_Pin, 1);
+	HAL_GPIO_WritePin(GPIOA, LED12_Pin, 1);
+}
