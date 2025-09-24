@@ -9,10 +9,8 @@
 #define INC_AUTO_LED_H_
 
 void display_led(int num);
-<<<<<<< Updated upstream
-=======
+
 void clearAllClock (); //tat tat ca 12 led
 void setNumberOnClock(int num); // từ 1->12
->>>>>>> Stashed changes
 
 #endif /* INC_AUTO_LED_H_ */

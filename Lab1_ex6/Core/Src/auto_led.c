@@ -2,7 +2,7 @@
  * auto_led.c
  *
  *  Created on: Sep 23, 2025
- *      Author: ASUS
+ *      Author: TD
  */
 
 
@@ -193,8 +193,7 @@ void display_led(int num){
 
 	}
 }
-<<<<<<< Updated upstream
-=======
+
 
 
 void clearAllClock(){
@@ -396,4 +395,4 @@ void setNumberOnClock(int num){
 
 	}
 }
->>>>>>> Stashed changes
+
