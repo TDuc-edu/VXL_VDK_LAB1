@@ -11,6 +11,6 @@
 void display_led(int num);
 
 void clearAllClock (); //tat tat ca 12 led
-void setNumberOnClock(int num); // từ 1->12
-
+void setNumberOnClock(int num); //sáng từ 1->12
+void clearNumberOnClock(int mum); /// tắt từ 1->12
 #endif /* INC_AUTO_LED_H_ */
